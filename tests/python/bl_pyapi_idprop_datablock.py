@@ -149,7 +149,7 @@ def check_lib():
     # check array of pointers in duplicated object
     for i in range(0, arr_len):
         expect_false_or_abort(
-            bpy.data.objects["Cube.001"].prop_array[i].test_prop ==
+            bpy.data.objects["Unique_Cube"].prop_array[i].test_prop ==
             bpy.data.objects['Light'])
 
 
