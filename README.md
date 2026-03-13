@@ -29,6 +29,12 @@ Development
 - [Developer Documentation](https://developer.blender.org/docs/)
 
 
+Security
+--------
+
+- [Security Policy & Vulnerability Reporting](SECURITY.md)
+
+
 License
 -------
 
