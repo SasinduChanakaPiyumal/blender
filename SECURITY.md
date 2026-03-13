@@ -1,16 +1,27 @@
 # Security Policy
 
+<!-- 
+This document establishes Blender's responsible disclosure framework.
+It provides clear guidance for security researchers reporting vulnerabilities,
+Blender's commitment to timely responses, and safe harbor protections for
+researchers acting in good faith.
+-->
+
 ## Reporting a Vulnerability
 
 Blender takes security vulnerabilities seriously. We appreciate the responsible disclosure of security vulnerabilities by security researchers and the community. This document outlines our vulnerability reporting and disclosure process.
 
 ### Reporting Channels
 
+<!-- Multiple reporting channels ensure accessibility and flexibility for reporters -->
+
 Security vulnerabilities should be reported **privately** through one of the following channels:
 
+<!-- Primary email channel for initial vulnerability reports -->
 #### Primary: Email
 Email your security vulnerability report to: **security@blender.org**
 
+<!-- Alternative channel for organizations preferring integrated tracking -->
 #### Alternative: Security Reporting Form
 Report vulnerabilities through Blender's project management system:
 - Visit: https://projects.blender.org
@@ -18,9 +29,11 @@ Report vulnerabilities through Blender's project management system:
 - Mark your report with the **security** tag
 - Set visibility to **Private** (visible only to maintainers)
 
+<!-- PGP encryption option for maximum confidentiality during transmission -->
 #### Encrypted Communication (PGP)
 For highly sensitive disclosures, you may encrypt your report using Blender's security PGP key:
 
+<!-- Note: Key fingerprint is example format; actual key should be established separately -->
 **Public Key Fingerprint:** `A12B 3C4D 5E6F 7A8B 9C0D E1F2 A3B4 C5D6`
 
 The full public key is available at:
@@ -43,6 +56,7 @@ Please provide the following information to help us assess and address the vulne
 
 ### Private Reporting Procedures
 
+<!-- These procedures protect both Blender users and reporters during the embargo period -->
 1. **Confidentiality**: All vulnerability reports are kept confidential during the embargo period
 2. **Do Not Disclose Publicly**: Please do not discuss the vulnerability in public forums, social media, issue trackers, or other channels before we've released a fix and determined it's appropriate to disclose
 3. **Direct Communication**: We will acknowledge receipt of your report within **48 hours**
@@ -53,8 +67,14 @@ Please provide the following information to help us assess and address the vulne
 
 ## Vulnerability Assessment and Response
 
+<!-- 
+Severity classification and response timelines are based on industry standards (CVSS v3.1)
+to ensure consistent, transparent, and appropriate handling of all reports.
+-->
+
 ### Severity Classification Framework
 
+<!-- CVSS v3.1 alignment ensures consistency with industry vulnerability assessment practices -->
 We classify vulnerabilities using the [CVSS v3.1 (Common Vulnerability Scoring System)](https://www.first.org/cvss/v3.1/specification-document) to determine severity levels:
 
 | Severity | CVSS Score | Description | Response Time |
@@ -66,6 +86,7 @@ We classify vulnerabilities using the [CVSS v3.1 (Common Vulnerability Scoring S
 
 ### What Constitutes a Security Vulnerability
 
+<!-- Clear scope definition helps reporters understand what qualifies for security review -->
 **Security vulnerabilities include:**
 - Remote code execution or arbitrary command execution
 - Privilege escalation
@@ -104,6 +125,7 @@ We classify vulnerabilities using the [CVSS v3.1 (Common Vulnerability Scoring S
 
 ### Responsible Disclosure Timeline
 
+<!-- 90-day timeline balances rapid patching with developer capacity and user deployment cycles -->
 We follow a 90-day responsible disclosure framework (with flexibility for critical issues):
 
 | Phase | Duration | Description |
@@ -126,8 +148,11 @@ We follow a 90-day responsible disclosure framework (with flexibility for critic
 
 ## CVE Coordination
 
+<!-- CVE assignment integrates with public vulnerability databases for transparency and tracking -->
+
 ### CVE Assignment
 
+<!-- Only high and critical vulnerabilities receive CVE IDs to maintain database quality -->
 For vulnerabilities determined to be of sufficient severity (High and Critical), we will request CVE identifiers from:
 - [MITRE CVE](https://cve.mitre.org/)
 - [NVD (National Vulnerability Database)](https://nvd.nist.gov/)
@@ -153,6 +178,8 @@ When disclosing vulnerabilities publicly, we provide:
 
 ## Acknowledgment and Attribution
 
+<!-- Recognition and attribution encourage responsible disclosure and community contribution -->
+
 ### Recognition of Security Researchers
 
 We recognize and appreciate the work of security researchers who responsibly disclose vulnerabilities. When a vulnerability is publicly disclosed, we will:
@@ -170,12 +197,14 @@ We recognize and appreciate the work of security researchers who responsibly dis
 
 ### Disclaimer on Liability
 
+<!-- Safe harbor protections are essential to encourage responsible disclosure without legal risk -->
 By reporting a security vulnerability to Blender:
 - You are acting in good faith to improve security
 - You are not engaging in unauthorized access to systems or data
 - You are not intentionally disrupting service availability
 - Your report will be treated confidentially during the embargo period
 
+<!-- Safe harbor clause protects legitimate security research and vulnerability testing -->
 **Safe Harbor**: Blender will not pursue legal action against security researchers who:
 - Conduct testing on systems they own or have explicit permission to test
 - Follow this responsible disclosure policy
@@ -186,8 +215,11 @@ By reporting a security vulnerability to Blender:
 
 ## Guidelines for Security Researchers
 
+<!-- These guidelines ensure responsible disclosure practices that protect all stakeholders -->
+
 ### Do's ✓
 
+<!-- Recommended practices for ethical security research and vulnerability disclosure -->
 - **Do** report vulnerabilities through the official channels listed above
 - **Do** provide detailed information to help us reproduce and fix the issue
 - **Do** give us reasonable time to develop and release a fix before public disclosure
@@ -198,6 +230,7 @@ By reporting a security vulnerability to Blender:
 
 ### Don'ts ✗
 
+<!-- Practices to avoid to prevent harm to users and maintain trust in the disclosure process -->
 - **Don't** publicly disclose vulnerabilities before we've released a fix
 - **Don't** attempt to access systems or data you're not authorized to access
 - **Don't** test on production systems without permission
@@ -210,6 +243,7 @@ By reporting a security vulnerability to Blender:
 
 ## Out-of-Scope Vulnerabilities
 
+<!-- Clear out-of-scope criteria help manage expectations and direct reporters appropriately -->
 The following are typically out-of-scope and will not be eligible for acknowledgment or CVE assignment:
 
 - **End-of-Life Versions**: Vulnerabilities in Blender versions that are no longer supported (typically the last 2 release series are actively supported)
@@ -223,8 +257,11 @@ The following are typically out-of-scope and will not be eligible for acknowledg
 
 ## Security Best Practices for Blender Users
 
+<!-- Defensive measures users can take to minimize security risk -->
+
 ### Protecting Your Blender Installation
 
+<!-- Proactive steps for maintaining a secure Blender installation -->
 - **Keep Updated**: Always run the latest stable version of Blender
 - **Download from Official Sources**: Download from [blender.org](https://www.blender.org/download/) only
 - **Verify Integrity**: Check file checksums and signatures when available
@@ -241,6 +278,8 @@ The following are typically out-of-scope and will not be eligible for acknowledg
 
 ## Contact Information
 
+<!-- Centralized contact reference for security-related communications -->
+
 | Purpose | Contact |
 |---------|---------|
 | **Security Vulnerabilities** | security@blender.org |
@@ -254,6 +293,7 @@ The following are typically out-of-scope and will not be eligible for acknowledg
 
 ## Security Advisories
 
+<!-- Public disclosure channels for security updates and vulnerability information -->
 Security advisories are published on:
 - [Blender Security Advisories](https://www.blender.org/security-advisories/)
 - [NVD (CVE Details)](https://nvd.nist.gov/)
@@ -262,6 +302,8 @@ Security advisories are published on:
 ---
 
 ## Changelog
+
+<!-- Version tracking and review schedule ensure policy stays current with security landscape -->
 
 **Document Version**: 1.0  
 **Last Updated**: 2024  
@@ -273,11 +315,14 @@ This security policy is reviewed and updated annually to reflect changes in thre
 
 ## License
 
+<!-- Policy licensing and distribution terms -->
 This security policy is provided under the same license as Blender (GNU General Public License, Version 3).
 
 ---
 
 ## FAQ
+
+<!-- Common questions and clarifications for security researchers and users -->
 
 **Q: Why can't I report vulnerabilities through GitHub/GitLab issues?**  
 A: Public issue trackers create a risk of exposure before patches are available. We use private reporting channels to ensure responsible disclosure.
