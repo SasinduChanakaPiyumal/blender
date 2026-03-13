@@ -32,6 +32,7 @@ Development
 Security
 --------
 
+<!-- For reporting security vulnerabilities responsibly, see SECURITY.md -->
 - [Security Policy & Vulnerability Reporting](SECURITY.md)
 
 
